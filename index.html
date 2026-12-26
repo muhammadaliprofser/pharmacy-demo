@@ -15,7 +15,7 @@
 <meta name="twitter:title" content="CarePlus Pharmacy | Medicine and Health Products with Home Delivery">
 <meta name="twitter:description" content="Sample pharmacy store with cart, prescription upload design and WhatsApp ordering.">
 <meta name="twitter:image" content="https://muhammadaliprofser.github.io/pharmacy-demo/og-image.svg">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' https://wa.me">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com https://thumb.wikimedia.org data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; connect-src 'self'; base-uri 'self'; form-action 'self' https://wa.me">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -265,10 +265,13 @@ footer .base b{color:var(--mint)}
 #toTop .ring .bgc{stroke:var(--line)}#toTop .ring .fgc{stroke:var(--deep);stroke-dasharray:151;stroke-dashoffset:151}
 #stickyBar{position:fixed;left:12px;right:92px;bottom:14px;z-index:103;background:var(--slate2);color:#fff;border-radius:17px;padding:12px 16px;display:none;justify-content:space-between;align-items:center;gap:12px;box-shadow:var(--shadow)}
 #stickyBar.show{display:flex}
-#cookie{position:fixed;left:0;right:0;bottom:0;z-index:100;background:var(--slate2);color:#e2e8f0;padding:13px 104px 13px var(--gutter);display:none;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:.92rem}
+#cookie{position:fixed;left:0;right:0;bottom:0;z-index:100;background:var(--slate2);color:#e2e8f0;padding:8px var(--gutter);display:none;gap:12px;align-items:center;justify-content:space-between;flex-wrap:nowrap;font-size:.88rem}
+#cookie>span:first-child{flex:1;min-width:0}
+#cookie .btn.small{padding:7px 14px;min-height:38px}
+.radial{transition:bottom .3s}body.cookie-on .radial{bottom:68px}body.cookie-on #stickyBar{bottom:64px}body.cookie-on #toTop{bottom:68px}
 #cookie.show{display:flex}
 #cookie a{color:var(--mint);font-weight:700}
-#cookie .cbtns{display:flex;gap:9px}
+#cookie .cbtns{display:flex;gap:9px;flex:none}
 #toasts{position:fixed;top:86px;right:16px;z-index:150;display:grid;gap:10px;justify-items:end}
 .toast{background:var(--slate2);color:#fff;padding:14px 19px;border-radius:14px;box-shadow:var(--shadow);font-weight:600;animation:tin .35s;max-width:min(340px,88vw)}
 .toast b{color:var(--mint)}
@@ -281,7 +284,7 @@ footer .base b{color:var(--mint)}
 .navlinks.open{display:flex}#menuBtn{display:grid}.mega{display:none}
 .qv{grid-template-columns:1fr}.glass.one{left:6px}.glass.two{right:6px}
 .tabs{width:100%;overflow-x:auto;flex-wrap:nowrap}.tabs button{white-space:nowrap}
-#cookie{padding-right:96px}
+#cookie{padding:8px 12px;gap:8px;font-size:.82rem}#cookie .cbtns{gap:6px}#cookie .btn.small{padding:6px 10px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
 </style>
@@ -611,19 +614,19 @@ $$("a",navLinks).forEach(function(a){a.addEventListener("click",function(){navLi
 var IMG=function(id){return "https://images.unsplash.com/photo-"+id+"?w=800&q=80&auto=format&fit=crop"};
 var products=[
 {id:1,name:"Paracetamol 500mg — 20 Tablets (Sample)",cat:"Medicine",price:180,stock:42,img:IMG("1584308666744-24d5c474f2ae"),desc:"Sample everyday tablet pack. Follow the label and your doctor advice."},
-{id:2,name:"ORS Hydration Sachets — Pack of 6 (Sample)",cat:"Medicine",price:320,stock:28,img:IMG("1587854692152-cbe660dbde88"),desc:"Sample oral rehydration sachets for home first-aid shelves."},
-{id:3,name:"Antiseptic Liquid 250ml (Sample)",cat:"Medicine",price:450,stock:4,img:IMG("1585435557343-3b092031a831"),desc:"Sample antiseptic bottle for minor cuts and cleaning."},
+{id:2,name:"ORS Hydration Sachets — Pack of 6 (Sample)",cat:"Medicine",price:320,stock:28,img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/ORT_saches.JPG/960px-ORT_saches.JPG",desc:"Sample oral rehydration sachets for home first-aid shelves."},
+{id:3,name:"Home First-Aid Essentials Kit (Sample)",cat:"Medicine",price:450,stock:4,img:IMG("1585435557343-3b092031a831"),desc:"Sample first-aid essentials with mask, thermometer and tablets for home shelves."},
 {id:4,name:"Vitamin D3 1000 IU — 60 Capsules (Sample)",cat:"Vitamins",price:1450,stock:35,img:IMG("1607619056574-7b8d3ee536b2"),desc:"Sample vitamin D supplement. Ask your doctor before use."},
 {id:5,name:"Multivitamin Daily — 30 Tablets (Sample)",cat:"Vitamins",price:980,stock:51,img:IMG("1471864190281-a93a3070b6de"),desc:"Sample once-daily multivitamin for adults."},
 {id:6,name:"Omega 3 Fish Oil — 60 Softgels (Sample)",cat:"Vitamins",price:1850,stock:0,img:IMG("1550572017-edd951b55104"),desc:"Sample omega 3 softgels. Currently out of stock in this demo."},
 {id:7,name:"Gentle Face Cleanser 150ml (Sample)",cat:"Personal Care",price:1150,stock:23,img:IMG("1556228578-8c89e6adf883"),desc:"Sample daily cleanser for a simple skin routine."},
 {id:8,name:"Moisturising Cream 200ml (Sample)",cat:"Personal Care",price:890,stock:31,img:IMG("1620916566398-39f1143ab7be"),desc:"Sample fragrance-light cream for dry skin days."},
 {id:9,name:"Herbal Shampoo 350ml (Sample)",cat:"Personal Care",price:760,stock:6,img:IMG("1571781926291-c477ebfd024b"),desc:"Sample everyday shampoo for the whole family shelf."},
-{id:10,name:"Baby Gentle Wipes — 80 Pieces (Sample)",cat:"Baby Care",price:540,stock:64,img:IMG("1519689680058-324335c77eba"),desc:"Sample soft wipes for gentle daily baby care."},
-{id:11,name:"Baby Lotion 200ml (Sample)",cat:"Baby Care",price:680,stock:19,img:IMG("1522771930-78848d9293e8"),desc:"Sample mild lotion made for delicate baby skin."},
-{id:12,name:"Digital Thermometer (Sample)",cat:"Devices",price:950,stock:17,img:IMG("1584362917165-526a968579e8"),desc:"Sample fast-read thermometer for home use."},
+{id:10,name:"Baby Swim Float Ring (Sample)",cat:"Baby Care",price:540,stock:64,img:IMG("1519689680058-324335c77eba"),desc:"Sample inflatable swim ring for supervised baby pool time."},
+{id:11,name:"Baby Hooded Onesie (Sample)",cat:"Baby Care",price:680,stock:19,img:IMG("1522771930-78848d9293e8"),desc:"Sample soft hooded onesie for everyday baby comfort."},
+{id:12,name:"Medicine Dose Cups — Pack of 4 (Sample)",cat:"Medicine",price:250,stock:17,img:IMG("1584362917165-526a968579e8"),desc:"Sample measuring cups for liquid medicine doses at home."},
 {id:13,name:"Blood Pressure Monitor (Sample)",cat:"Devices",price:6500,stock:9,img:IMG("1615486511484-92e172cc4fe0"),desc:"Sample arm monitor with a clear digital display."},
-{id:14,name:"Pulse Oximeter (Sample)",cat:"Devices",price:2850,stock:3,img:IMG("1631815589968-fdb09a223b1e"),desc:"Sample fingertip oximeter with one-button reading."}
+{id:14,name:"Pulse Oximeter (Sample)",cat:"Devices",price:2850,stock:3,img:"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/FingertipPulseOximeter300C2.jpg/960px-FingertipPulseOximeter300C2.jpg",desc:"Sample fingertip oximeter with one-button reading."}
 ];
 var cats=["All","Medicine","Vitamins","Personal Care","Baby Care","Devices"];
 var state={cat:"All",query:"",sort:"featured",favOnly:false};
@@ -982,9 +985,9 @@ toTop.addEventListener("click",function(){window.scrollTo({top:0,behavior:reduce
 
 /* cookie strip (delayed, offset from radial button) */
 if(!store("cp-cookie")){
- setTimeout(function(){$("#cookie").classList.add("show")},2600);
+ setTimeout(function(){$("#cookie").classList.add("show");document.body.classList.add("cookie-on")},2600);
 }
-function cookieChoice(v){store("cp-cookie",v);$("#cookie").classList.remove("show");toast("Cookie choice <b>saved</b>")}
+function cookieChoice(v){store("cp-cookie",v);$("#cookie").classList.remove("show");document.body.classList.remove("cookie-on");toast("Cookie choice <b>saved</b>")}
 $("#cookieOk").addEventListener("click",function(){cookieChoice("accepted")});
 $("#cookieNo").addEventListener("click",function(){cookieChoice("declined")});
 
