@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<rect width="1200" height="630" fill="#1e293b"/>
+<rect x="0" y="470" width="1200" height="160" fill="#047857"/>
+<circle cx="1020" cy="150" r="190" fill="#334155"/>
+<path d="M1020 70v160M940 150h160" stroke="#a7f3d0" stroke-width="42" stroke-linecap="round"/>
+<text x="80" y="190" font-family="Georgia,serif" font-size="92" font-weight="700" fill="#ffffff">CarePlus Pharmacy</text>
+<text x="84" y="272" font-family="Arial,sans-serif" font-size="40" fill="#d1fae5">Medicine and health products, delivered home</text>
+<text x="84" y="348" font-family="Arial,sans-serif" font-size="32" fill="#cbd5e1">Prescription upload design · Cart · WhatsApp ordering</text>
+<text x="84" y="552" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#ffffff">Demo website — sample content · 0300-1234567</text>
+</svg>

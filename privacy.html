@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | CarePlus Pharmacy — Demo Website</title>
+<meta name="description" content="Privacy policy for the CarePlus Pharmacy demo website. Sample content, device storage only, no data collection.">
+<link rel="canonical" href="https://muhammadaliprofser.github.io/pharmacy-demo/privacy.html">
+<meta property="og:type" content="website"><meta property="og:title" content="Privacy Policy | CarePlus Pharmacy">
+<meta property="og:description" content="Privacy policy for the CarePlus Pharmacy demo website. Sample content, device storage only, no data collection.">
+<meta property="og:url" content="https://muhammadaliprofser.github.io/pharmacy-demo/">
+<meta property="og:image" content="https://muhammadaliprofser.github.io/pharmacy-demo/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' https://images.unsplash.com data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; base-uri 'self'">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>:root{--slate:#334155;--slate2:#1e293b;--mint:#a7f3d0;--mint2:#d1fae5;--deep:#047857;--deep2:#065f46;--ink:#1e293b;--muted:#475569;--bg:#f8fafc;--surface:#fff;--line:#dbe4ea}
+html[data-theme=dark]{--ink:#f1f5f9;--muted:#cbd5e1;--bg:#0f172a;--surface:#1e293b;--line:#334155}
+*{box-sizing:border-box;margin:0}body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:860px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+header{position:sticky;top:0;background:var(--surface);border-bottom:1px solid var(--line);padding:14px 0}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:14px}
+.logo{display:flex;gap:10px;align-items:center;text-decoration:none;color:var(--ink);font-weight:800;font-size:1.15rem}
+.mark{width:42px;height:42px;border-radius:12px;background:var(--slate2);color:var(--mint);display:grid;place-items:center;font-size:1.4rem;font-weight:800}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--deep);color:#fff;font-weight:700;padding:12px 22px;border-radius:12px;border:0;text-decoration:none;box-shadow:0 4px 0 var(--deep2);min-height:48px;cursor:pointer;font:inherit}
+main{padding:52px 0 70px}h1{font-family:Fraunces,Georgia,serif;font-size:clamp(2rem,5vw,3rem);line-height:1.12;margin-bottom:12px}
+h2{font-size:1.25rem;margin:30px 0 8px}p,li{color:var(--muted)}ul{padding-left:22px;margin:8px 0}
+.crumbs{font-size:.9rem;color:var(--muted);margin-bottom:20px}.crumbs a{color:var(--deep2);font-weight:600;text-decoration:none}
+html[data-theme=dark] .crumbs a{color:#6ee7b7}
+footer{background:#0f172a;color:#cbd5e1;padding:30px 0}footer b{color:var(--mint)}
+:focus-visible{outline:3px solid var(--deep);outline-offset:2px}
+.big{font-family:Fraunces,Georgia,serif;font-size:clamp(4.5rem,14vw,8rem);color:var(--deep2);line-height:1}
+html[data-theme=dark] .big{color:#6ee7b7}</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="index.html"><span class="mark">+</span>CarePlus Pharmacy</a>
+<button class="btn" id="themeBtn" type="button">Dark Mode</button></div></header>
+<main><div class="wrap">
+<p class="crumbs"><a href="index.html">Home</a> › Privacy</p>
+<h1>Privacy Policy</h1>
+<p>CarePlus Pharmacy is a demo website with sample content. This page explains, in plain words, how this demo handles information and how the real client website will be set up.</p>
+<h2>What this demo stores</h2>
+<ul><li>Your cart, favourites, recently viewed products, saved sample orders, theme choice and cookie choice are stored only in your own browser on your device.</li>
+<li>Nothing from this demo is sent to a server. The prescription upload design shows the chosen file name on your screen only — the file is never uploaded anywhere.</li>
+<li>WhatsApp buttons open WhatsApp with a message you can review before sending. Nothing is sent until you press send inside WhatsApp.</li></ul>
+<h2>Cookies and analytics</h2>
+<p>This demo sets no tracking cookies and runs no analytics. The cookie strip records your choice on your device only. On the real client website, the client's own analytics account is added after launch with their permission, and this policy is updated to match.</p>
+<h2>Prescriptions and health information</h2>
+<p>On the real pharmacy website, prescription photos and order details are handled only by the pharmacy team for preparing your order, stored securely on the client's hosting, and never sold or shared for advertising.</p>
+<h2>Your choices</h2>
+<p>You can clear everything this demo saved by clearing your browser site data. For the real website, customers can ask the pharmacy to correct or delete their order information using the contact details on the home page.</p>
+<h2>Contact</h2>
+<p>Sample contact: 0300-1234567, 24 Main Road, Model Town, Lahore.</p>
+</div></main>
+<footer><div class="wrap">© 2026 CarePlus Pharmacy — sample content. <b>Demo website by Muhammad Ali</b> — Web Developer</div></footer>
+<script>
+try{var t=JSON.parse(localStorage.getItem("cp-theme"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}
+document.getElementById("themeBtn").addEventListener("click",function(){
+ var n=document.documentElement.getAttribute("data-theme")==="dark"?"light":"dark";
+ document.documentElement.setAttribute("data-theme",n);
+ try{localStorage.setItem("cp-theme",JSON.stringify(n))}catch(e){}
+ this.textContent=n==="dark"?"Light Mode":"Dark Mode";
+});
+</script>
+</body>
+</html>
